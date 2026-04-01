@@ -52,3 +52,15 @@ This project demonstrates **data preprocessing, model training, and inference au
 ---
 
 ## 📂 Project Structure
+
+---
+
+## ▶️ Usage
+
+### 1. Install dependencies
+
+```bash```
+pip install -r requirements.txt
+
+### 2. Run the script
+python main.py
